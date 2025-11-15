@@ -1,0 +1,1 @@
+/**sUM OF all prime digit of each element of an array */
